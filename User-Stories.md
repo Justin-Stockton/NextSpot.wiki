@@ -64,7 +64,11 @@
 
 - As a logged-out unauthorized User I want to be prompted with a sign-in option when trying to book a trip.
   - So that I don't go through the process of booking without having an account.
-
+## Viewing Current bookings
+-As a logged-in User I want to have the ability to view all of the trips I have booked
+  - While on the `/:username` page:
+     - I can view edit or delete my currently booked trips
+        - So that I can easily manage my bookings.
 ## Reading Reviews
 
 - As a user, I want to be able to view the reviews on the spot under the details.
