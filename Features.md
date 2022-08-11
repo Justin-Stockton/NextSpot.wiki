@@ -9,8 +9,8 @@
 ## Reviews
 
 - Users can view reviews and their respective ratings for a spot
-- Users can create a review on a spot
-- Users can edit their own review and rating
+- Users can create reviews on a spot
+- Users can edit their own reviews and ratings
 - Users can delete their own reviews
 
 ## Bookings
