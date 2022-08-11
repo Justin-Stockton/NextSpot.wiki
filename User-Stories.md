@@ -77,18 +77,18 @@
 
 ## Creating Reviews
 
-- As a user, I want to be able to add a review on the spot under the details.
+- As a user, I want to be able to add reviews on the spot under the details.
   - While on the `/:spotId/:spotname` page:
     - So that my opinion can be voiced to other users.
 
 ## Updating Reviews
 
-- As a user, I want to be able to update my review on the spot under the details.
+- As a user, I want to be able to update my reviews on the spot under the details.
   - While on the `/:spotId/:spotname` page:
-    - So that if my opinion changes or my review had an inaccuracy I can fix it without having to make a new one.
+    - So that if my opinion changes or my reviews had an inaccuracy I can fix it without having to make a new one.
 
 ## Deleting Reviews
 
-- As a user, I want to be able to delete my review on the spot under the details.
+- As a user, I want to be able to delete my reviews on the spot under the details.
   - While on the `/:spotId/:spotname` page:
     - So that if I no longer want my opinion to be there I can remove it.
